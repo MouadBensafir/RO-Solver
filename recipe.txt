@@ -1,0 +1,18 @@
+alliances|--polish 150
+reliability|--swap 0 --polish 48
+reliability|--rounds 0 --polish 12 --seed 101 --preheat 0.1
+alliances|--rounds 0 --polish 12 --seed 101 --preheat 0.1
+reliability|--rounds 0 --polish 12 --seed 102 --preheat 0.02
+alliances|--rounds 0 --polish 12 --seed 102 --preheat 0.02
+reliability|--rounds 0 --polish 12 --seed 103 --dynamic 0
+alliances|--rounds 0 --polish 12 --seed 103 --dynamic 0
+reliability|--rounds 0 --polish 12 --seed 104 --rho 1.1
+alliances|--rounds 0 --polish 12 --seed 104 --rho 1.1
+reliability|--rounds 0 --polish 12 --seed 105 --swap 0
+alliances|--rounds 0 --polish 12 --seed 105 --swap 0
+reliability|--rounds 0 --polish 12 --seed 106 --compound 40
+strikes|--dynamic 0 --slots slots/strikes.txt --polish 48
+strikes|--dynamic 0 --rounds 0 --polish 48 --preheat 0.2
+strikes|--dynamic 0 --rounds 0 --polish 48 --preheat 0.2 --seed 1
+# affinages après la LNS
+strikes|--dynamic 0 --rounds 0 --polish 48 --preheat 0.4 --calibrate 1 --penalty 0.005 --harden 3000 --seed 102

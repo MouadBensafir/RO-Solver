@@ -1,0 +1,6 @@
+build/
+instances/
+solutions/
+.venv/
+__pycache__/
+*.zip
